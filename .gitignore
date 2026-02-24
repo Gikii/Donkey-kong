@@ -1,0 +1,17 @@
+# Pliki konfiguracyjne i ukryte foldery Visual Studio
+.vs/
+*.vcxproj.user
+
+# Foldery kompilacji (zbudowana gra)
+Debug/
+Release/
+x64/
+
+# Pliki wykonywalne
+*.exe
+*.out
+*.app
+
+# Twoje lokalne kopie zapasowe i pliki tymczasowe
+*.kopia.cpp
+*.kopia.templatki.cpp
